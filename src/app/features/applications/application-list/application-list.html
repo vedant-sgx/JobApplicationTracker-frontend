@@ -1,0 +1,17 @@
+<h2>Applications</h2>
+<table>
+  <tr>
+    <th>Company</th>
+    <th>Position</th>
+    <th>Status</th>
+    <th>Title</th>
+    <th>Action</th>
+  </tr>
+  <tr *ngFor="let app of applications">
+    <td>{{ getCompanyName(app) }}</td> <!-- Show companyName if available -->
+    <td>{{ app.position }}</td>
+    <td>{{ app.status }}</td>
+    <!-- <td>{{ app.title }}</td> -->
+    <td><a [routerLink]="['/applications', app.id]">View Details</a></td>
+  </tr>
+</table>

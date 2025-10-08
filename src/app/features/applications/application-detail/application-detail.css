@@ -1,0 +1,12 @@
+.detail-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.detail-container h2 {
+  color: #2c3e50;
+}
+
+.detail-container p {
+  color: #555;
+}
